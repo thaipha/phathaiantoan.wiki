@@ -15,6 +15,7 @@ Bác sĩ sẽ cho bạn một xét nghiệm mang thai và, ở một số tiểu
 Việc nhìn thấy những khối mô lớn hoặc huyết khối sau khi uống misoprostol là hoàn toàn bình thường. Việc chảy máu sẽ bắt đầu giảm dần sau vài giờ, thường khoảng 4-5 tiếng, nhưng có thể lâu hơn. Đau bụng sẽ tiếp tục trong một hoặc hai ngày và giảm cường độ theo thời gian. Nếu bạn cảm thấy đau hoặc buồn nôn, bác sĩ có thể kê toa thuốc chống buồn nôn và bạn có thể dùng ibuprofen - chỉ cần không dùng aspirin, chất làm loãng máu và có thể gây chảy máu nhiều hơn.
 
 Chảy máu và huyết khối có thể tiếp tục trong hai đến ba tuần sau khi phá thai. Bác sĩ sẽ gặp lại bạn để theo dõi, nơi bạn sẽ được xét nghiệm máu và có thể là một siêu âm khác để đảm bảo rằng việc phá thai hoàn tất và bạn khỏe mạnh.
+![pha_thai_thuoc](http://images.alobacsi.vn/Images/Uploaded/Share/2012/07/17/pha-thai-bang-thuoc.jpg)
 
 Tác dụng phụ của thuốc phá thai?
 
